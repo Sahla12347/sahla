@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gypsum Ceiling Project Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Project Planner</h1>
+    <nav class="header-actions">
+      <a class="btn" href="dashboard.html" id="open-dashboard">Team Activity Dashboard</a>
+      <button class="btn" id="download-page">Download Page</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="project-controls card">
+      <div class="row">
+        <label for="project-select">Select Project</label>
+        <select id="project-select"></select>
+        <div class="btn-group">
+          <button id="new-project" class="btn primary">New Project</button>
+          <button id="delete-project" class="btn danger">Delete Project</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="project-area" class="card">
+      <header class="section-header">
+        <h2 id="project-title">Project: —</h2>
+        <button id="add-area" class="btn">Add New Area</button>
+      </header>
+
+      <div id="areas-container" class="areas-container">
+        <!-- Dynamic area blocks go here -->
+      </div>
+    </section>
+
+    <section class="views card">
+      <div class="row space-between">
+        <div class="view-buttons">
+          <button class="btn view-btn" data-view="report">Report View</button>
+          <button class="btn view-btn" data-view="calendars">Calendars View</button>
+          <button class="btn view-btn" data-view="legend">Legend View</button>
+        </div>
+        <small class="muted">Changes auto-save to localStorage.</small>
+      </div>
+
+      <div id="view-output" class="view-output">
+        <!-- Report / Calendar / Legend will render here -->
+      </div>
+    </section>
+
+    <footer class="card muted small">
+      Gypsum Ceiling Project Planner — local, single-file, HTML / CSS / JS.
+    </footer>
+  </main>
+
+  <!-- utilities and libs -->
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+  <script src="utils.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Team Activity Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Team Activity Dashboard</h1>
+    <nav class="header-actions">
+      <a class="btn" href="index.html">Back to Planner</a>
+      <button id="download-dashboard" class="btn">Download Dashboard</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Monthly Team Calendars</h2>
+      <p class="muted">Click highlighted day squares to see tasks for that team on that date.</p>
+    </section>
+
+    <section id="calendars-container" class="calendars-container">
+      <!-- Calendars generated here -->
+    </section>
+
+    <footer class="card muted small">
+      Dashboard powered by the same local project data.
+    </footer>
+  </main>
+
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+  <script src="utils.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

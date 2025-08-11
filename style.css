@@ -1,0 +1,83 @@
+:root{
+  --primary-color:#0b63ff;
+  --accent:#0b9a66;
+  --danger:#e53e3e;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --border:#e6e9ef;
+  --text:#0f1724;
+
+  --team-gypsum: #FFD28A;
+  --team-ac:     #A7F3D0;
+  --team-wiring: #BFDBFE;
+  --team-plumb:  #FBCFE8;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+a{color:inherit;text-decoration:none}
+.container{max-width:1100px;margin:20px auto;padding:12px}
+.app-header{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;background:linear-gradient(90deg,#ffffff66, #ffffff);border-bottom:1px solid var(--border);border-radius:8px}
+.app-header h1{margin:0;font-size:20px}
+.header-actions{display:flex;gap:8px;align-items:center}
+
+.card{background:var(--card);padding:14px;border-radius:10px;border:1px solid var(--border);margin:12px 0;box-shadow:0 1px 3px rgba(12,15,30,0.03)}
+.row{display:flex;align-items:center;gap:10px}
+.space-between{justify-content:space-between}
+.btn{padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:transparent;cursor:pointer;font-weight:600}
+.btn.primary{background:var(--primary-color);color:#fff;border:none}
+.btn.danger{background:transparent;color:var(--danger);border:1px solid rgba(229,62,62,0.15)}
+.btn:active{transform:translateY(1px)}
+.section-header{display:flex;align-items:center;justify-content:space-between}
+#areas-container{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+
+.area{
+  border:1px dashed var(--border);
+  padding:12px;border-radius:8px;background:#fbfdff;
+}
+.area-header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.area-title{display:flex;gap:10px;align-items:center}
+.area-title input{font-weight:700;padding:6px;border-radius:6px;border:1px solid var(--border);min-width:180px}
+.tasks{display:flex;flex-direction:column;gap:8px}
+.task-row{display:flex;gap:8px;align-items:center}
+.task-row select, .task-row input[type="date"]{padding:6px;border-radius:6px;border:1px solid var(--border)}
+.task-row .task-delete{background:transparent;border:1px solid var(--border);padding:6px;border-radius:6px}
+
+.view-output{margin-top:12px;min-height:120px}
+.report{display:flex;flex-direction:column;gap:8px}
+.report .report-area{border-left:6px solid var(--border);padding:8px;border-radius:6px;background:#fff}
+.legend{display:flex;gap:8px;flex-wrap:wrap}
+.legend .legend-item{padding:8px;border-radius:6px;border:1px solid var(--border);min-width:140px}
+
+.calendars-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:12px}
+.calendar{border:1px solid var(--border);padding:8px;border-radius:8px;background:#fff}
+.calendar h3{margin:0 0 6px 0;font-size:16px}
+.weekdays{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-weight:700;color:var(--muted);font-size:12px;margin-bottom:6px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.day{
+  min-height:58px;padding:6px;border-radius:6px;border:1px solid transparent;background:transparent;position:relative;font-size:13px
+}
+.day .date-num{position:absolute;top:6px;right:6px;font-size:12px;color:var(--muted)}
+.day .dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-top:18px}
+.day.highlight{background:linear-gradient(90deg,rgba(11,99,255,0.06), rgba(11,154,102,0.03));border-color:rgba(11,99,255,0.08)}
+.popup{
+  position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:999;background:var(--card);padding:12px;border-radius:10px;box-shadow:0 6px 30px rgba(9,10,25,0.12);border:1px solid var(--border);min-width:280px
+}
+.popup h4{margin:0 0 8px 0}
+.popup .close{position:absolute;right:8px;top:6px;border:none;background:transparent;font-weight:700;cursor:pointer}
+.small{font-size:13px}
+.muted{color:var(--muted)}
+
+.team-legend{display:flex;gap:8px;align-items:center}
+.legend-swatch{width:16px;height:16px;border-radius:4px;display:inline-block;border:1px solid rgba(0,0,0,0.06)}
+.team-gypsum .legend-swatch{background:var(--team-gypsum)}
+.team-ac .legend-swatch{background:var(--team-ac)}
+.team-wiring .legend-swatch{background:var(--team-wiring)}
+.team-plumbing .legend-swatch{background:var(--team-plumb)}
+
+@media (max-width:700px){
+  .app-header{flex-direction:column;gap:8px;align-items:flex-start}
+  .row{flex-direction:column;align-items:flex-start}
+  .task-row{flex-direction:column;align-items:flex-start}
+}
